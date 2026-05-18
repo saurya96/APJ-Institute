@@ -1,0 +1,40 @@
+.admission-process {
+  padding: 40px 20px;
+  text-align: center;
+  background-color: #003366;
+  color: white;
+}
+
+.admission-process h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.steps {
+  display: flex;
+  justify-content: space-around;
+}
+
+.step {
+  max-width: 200px;
+}
+
+.step-icon {
+  background-color: #fff;
+  color: #003366;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 15px;
+}
+
+.step-icon i {
+  font-size: 40px;
+}
+
+.step h3 {
+  font-size: 18px;
+}

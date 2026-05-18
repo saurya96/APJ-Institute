@@ -1,0 +1,57 @@
+.admission-process {
+  background: var(--navy-2);
+  padding: 36px 0 46px;
+  color: #fff;
+}
+
+.admission-process h2 {
+  font-size: 22px;
+  margin: 0 0 24px;
+  text-align: center;
+  letter-spacing: 0.4px;
+}
+
+.steps {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.step {
+  background: #fff;
+  color: #1b2a7c;
+  border-radius: 10px;
+  padding: 18px 12px;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(3, 16, 59, 0.3);
+}
+
+.step-icon {
+  background-color: #eef4ff;
+  color: #1b2a7c;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 12px;
+}
+
+.step-icon i {
+  font-size: 26px;
+}
+
+.step h3 {
+  font-size: 13px;
+  margin: 0;
+}
+
+@media (max-width: 960px) {
+  .steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

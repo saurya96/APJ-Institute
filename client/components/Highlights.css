@@ -1,0 +1,27 @@
+.highlights {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px 20px;
+  background-color: #f8f9fa;
+}
+
+.highlight-item {
+  text-align: center;
+  max-width: 200px;
+}
+
+.highlight-item i {
+  font-size: 40px;
+  color: #007bff;
+  margin-bottom: 15px;
+}
+
+.highlight-item h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.highlight-item p {
+  font-size: 14px;
+  color: #555;
+}

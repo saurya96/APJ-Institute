@@ -1,0 +1,37 @@
+:root {
+  --navy: #1a2c79;
+  --navy-2: #0f2a74;
+  --navy-3: #23378b;
+  --sky: #dff1ff;
+  --accent: #f27a2a;
+  --text: #1d2230;
+  --muted: #6b7488;
+  --card: #ffffff;
+  --border: #e4e8f1;
+  --shadow: 0 12px 24px rgba(16, 24, 40, 0.12);
+  --font: 'Montserrat', 'Segoe UI', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--text);
+  background: #f6f8fc;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+}

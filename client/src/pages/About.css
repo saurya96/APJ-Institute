@@ -1,0 +1,100 @@
+.about {
+  background: #f4f6fb;
+  min-height: 100vh;
+  padding-bottom: 48px;
+}
+
+.about-hero {
+  position: relative;
+  height: 300px;
+  background: linear-gradient(120deg, rgba(7, 35, 89, 0.9), rgba(7, 35, 89, 0.45)),
+    linear-gradient(0deg, #0b2e6b, #0b2e6b);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.about-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.2), transparent 55%);
+}
+
+.about-hero-content {
+  position: relative;
+  text-align: center;
+  color: #fff;
+  padding: 0 20px;
+  max-width: 720px;
+}
+
+.about-hero-content h1 {
+  font-size: 32px;
+  margin: 0 0 10px;
+  font-weight: 700;
+}
+
+.about-hero-content p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.about-body {
+  max-width: 1100px;
+  margin: -40px auto 0;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 18px;
+}
+
+.about-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 14px 24px rgba(16, 24, 40, 0.12);
+  border: 1px solid #e6eaf2;
+}
+
+.about-card h2 {
+  margin: 0 0 10px;
+  color: #0f2a74;
+  font-size: 18px;
+}
+
+.about-card h3 {
+  margin: 0 0 10px;
+  color: #0f2a74;
+  font-size: 16px;
+}
+
+.about-card p {
+  margin: 0 0 12px;
+  color: #4a5568;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.about-card p:last-child {
+  margin-bottom: 0;
+}
+
+.about-mission {
+  background: #0b2e6b;
+  color: #fff;
+  border: none;
+}
+
+.about-mission h3,
+.about-mission p {
+  color: #fff;
+}
+
+@media (max-width: 900px) {
+  .about-body {
+    grid-template-columns: 1fr;
+  }
+}
